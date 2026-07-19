@@ -1,0 +1,16 @@
+name: openclaw-novel-writer
+version: 1.0.0
+description: "OpenClaw 长篇小说写作技能：通过轻量角色数据库与剧情数据库防止多章节创作跑偏。"
+homepage: https://github.com/openclaw/openclaw
+author: OpenClaw Community
+license: MIT
+topics:
+  - openclaw
+  - 小说
+  - 长篇小说
+  - 写作
+  - 剧情
+  - 角色
+  - 连续性
+skills:
+  - skills/openclaw-novel-writer
