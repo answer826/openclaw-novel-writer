@@ -1,53 +1,55 @@
-# OpenClaw 长篇小说写作技能
+# OpenClaw Novel Writer
 
-一个帮助 OpenClaw agent 创作长篇小说的技能包，解决多章节写作容易偏题、角色与剧情前后矛盾的问题。
+A long-form novel writing skill for OpenClaw agents. It prevents multi-chapter stories from drifting off-topic and keeps characters and plot consistent through lightweight databases and a mandatory check workflow.
 
-## 核心思路
+[中文说明](README.zh-CN.md)
 
-用 **轻量数据库 + 强制检查流程** 约束 agent：
+## Core Idea
 
-1. **写作前必须查询**角色数据库和剧情数据库，明确本章目标后才能动笔。
-2. **写作后必须更新**章节摘要、角色状态、剧情进度。
-3. **交稿前必须运行**反偏题检查清单，任何一项不通过即需修改。
+Use **lightweight databases + a forced check workflow** to constrain the agent:
 
-## 文件结构
+1. **Before writing**, the agent must query the character database and plot database to clarify the chapter's goal.
+2. **After writing**, the agent must update the chapter summary, character states, and plot progress.
+3. **Before delivery**, the agent must run the anti-drift checklist. Any failed item requires revision.
+
+## File Structure
 
 ```
 skills/openclaw-novel-writer/
-├── SKILL.md                      # 核心工作流
+├── SKILL.md                      # Core workflow
 └── references/
-    ├── novel-context-template.md       # 小说总纲模板
-    ├── character-database-template.md  # 角色数据库模板
-    ├── plot-database-template.md       # 剧情数据库模板
-    ├── chapter-summary-template.md     # 章节摘要模板
-    └── anti-drift-checklist.md         # 反偏题检查清单
+    ├── novel-context-template.md       # Novel context template
+    ├── character-database-template.md  # Character database template
+    ├── plot-database-template.md       # Plot database template
+    ├── chapter-summary-template.md     # Chapter summary template
+    └── anti-drift-checklist.md         # Anti-drift checklist
 ```
 
-## 安装
+## Installation
 
-### 通过 ClawHub（推荐）
+### Via ClawHub (Recommended)
 
 ```bash
-clawhub install <your-name>/openclaw-novel-writer
+clawhub install answer826/openclaw-novel-writer
 ```
 
-### 手动安装
+### Manual
 
 ```bash
-git clone https://github.com/<your-name>/openclaw-novel-writer.git
+git clone https://github.com/answer826/openclaw-novel-writer.git
 cp -r openclaw-novel-writer/skills/* ~/.agents/skills/
 ```
 
-## 使用
+## Usage
 
-直接对 OpenClaw agent 说：
+Just ask your OpenClaw agent naturally:
 
-- “帮我写一部玄幻小说，先建角色数据库和剧情大纲。”
-- “继续写第 8 章，主角参加拍卖会。”
-- “检查一下目前的故事有没有前后矛盾。”
+- "Help me write a fantasy novel. Create the character database and plot outline first."
+- "Continue with chapter 8. The protagonist attends an auction."
+- "Check my story for continuity errors."
 
-Agent 会自动读取 `.agents/novel/` 下的数据库，完成写作并更新记录。
+The agent will automatically read the databases under `.agents/novel/`, write the content, and update the records.
 
-## 开源协议
+## License
 
 MIT License

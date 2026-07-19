@@ -1,6 +1,6 @@
 ---
 name: openclaw-novel-writer
-description: 当用户想要创作、规划或续写长篇小说、连载小说时使用。触发词包括“写小说”“继续我的故事”“写第X章”“下一章”“小说大纲”“角色数据库”“剧情大纲”“保持故事连贯”“不要偏题”“检查前后矛盾”等。本技能解决长篇写作中最容易跑偏的问题：强制 agent 在写作前查询角色数据库与剧情数据库，写作后更新摘要与连续性记录。
+description: Use when the user wants to write, plan, or continue a long-form novel or serialized fiction. Triggers include "write a novel," "continue my story," "write chapter X," "next chapter," "novel outline," "character database," "plot outline," "story continuity," "keep story on track," "avoid going off topic," "check consistency," as well as Chinese triggers like “写小说”“继续我的故事”“写第X章”“下一章”“小说大纲”“角色数据库”“剧情大纲”“保持故事连贯”“不要偏题”“检查前后矛盾”. This skill prevents long-form stories from drifting off-topic by forcing the agent to query lightweight character and plot databases before writing and update summaries after writing.
 ---
 
 # OpenClaw 长篇小说写作技能
