@@ -1,0 +1,56 @@
+# 角色数据库
+# 每新增或修改角色，必须更新本文件。写作前通读本文件，确保角色行为一致。
+
+protagonist:
+  name: ""
+  gender_age: ""
+  identity: ""
+  appearance: ""
+  core_personality: []        # 3-5 个关键词，如：冷静、记仇、护短
+  taboos: []                  # 绝对不会做的事
+  current_goal: ""
+  long_term_goal: ""
+  abilities: []               # 当前掌握的能力与上限
+  weaknesses: []              # 性格或能力上的短板
+  relationships: {}           # 与关键角色的关系与态度
+  current_state:
+    location: ""
+    injuries: ""
+    resources: ""
+    psychological: ""
+  knows: []                   # 角色当前已知的信息/秘密列表
+  first_appearance: 0
+  last_updated: 0
+
+supporting_characters:
+  - name: ""
+    identity: ""
+    relationship_to_protagonist: ""
+    core_personality: []
+    current_goal: ""
+    ability_boundary: ""
+    current_state: ""
+    knows: []
+    first_appearance: 0
+
+antagonists:
+  - name: ""
+    faction: ""
+    conflict_with_protagonist: ""
+    motivation: ""
+    current_power: ""
+    weakness: ""
+    current_state: ""
+    knows: []
+    first_appearance: 0
+
+minor_characters:
+  - name: ""
+    one_sentence_role: ""
+    appeared_chapters: []
+
+change_log:
+  - date_or_chapter: ""
+    character: ""
+    change: ""
+    reason: ""

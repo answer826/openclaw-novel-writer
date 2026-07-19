@@ -1,0 +1,23 @@
+# 承诺/誓言账本
+# 角色之间的承诺、誓言、约定，带截止日期。逾期需处理。
+
+promises:
+  - id: "P001"
+    promiser: ""              # 承诺人
+    promisee: ""              # 被承诺人
+    content: ""               # 承诺内容
+    made_chapter: 0           # 做出承诺的章节
+    due_chapter: 0            # 截止章节
+    status: "未兑现"          # 未兑现 / 已兑现 / 已违约 / 已废弃
+    fulfilled_chapter: 0
+    notes: ""
+
+  - id: "P002"
+    promiser: ""
+    promisee: ""
+    content: ""
+    made_chapter: 0
+    due_chapter: 0
+    status: "未兑现"
+    fulfilled_chapter: 0
+    notes: ""

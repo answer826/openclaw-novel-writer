@@ -1,0 +1,19 @@
+# 能力/境界进阶账本
+# 记录角色能力变化，校验单调性（不允许无理由倒退）。
+
+progression:
+  - character: ""
+    chapter: 0
+    stage: ""                 # 如：炼气期、筑基期
+    abilities_gained: []
+    abilities_lost: []
+    reason: ""
+    notes: ""
+
+  - character: ""
+    chapter: 0
+    stage: ""
+    abilities_gained: []
+    abilities_lost: []
+    reason: ""
+    notes: ""

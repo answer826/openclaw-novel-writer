@@ -1,0 +1,21 @@
+# 副线追踪
+# 记录所有副线的最后推进章节，超过 20 章未推进需提醒。
+
+subplots:
+  - name: ""
+    related_main_plot: ""
+    goal: ""
+    involved_characters: []
+    status: "未开始"           # 未开始 / 进行中 / 已结束
+    last_advanced_chapter: 0
+    next_step: ""
+    notes: ""
+
+  - name: ""
+    related_main_plot: ""
+    goal: ""
+    involved_characters: []
+    status: "未开始"
+    last_advanced_chapter: 0
+    next_step: ""
+    notes: ""

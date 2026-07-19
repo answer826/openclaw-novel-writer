@@ -1,0 +1,19 @@
+# 正典事实账本
+# 只追加不修改。每条事实必须包含原文引用与 known_by 字段。
+
+facts:
+  - id: "F001"
+    fact: ""                  # 原子事实断言，如：主角左肩有旧伤
+    source_chapter: 0         # 首次出现的章节
+    source_quote: ""          # 原文引用
+    known_by: []              # 谁知道这个事实？角色名列表
+    immutable: true           # 是否不可变更
+    notes: ""
+
+  - id: "F002"
+    fact: ""
+    source_chapter: 0
+    source_quote: ""
+    known_by: []
+    immutable: true
+    notes: ""
