@@ -52,14 +52,6 @@ skills/openclaw-novel-writer/
 
 ## Installation
 
-### Via ClawHub (Recommended)
-
-```bash
-clawhub install answer826/openclaw-novel-writer
-```
-
-### Manual
-
 ```bash
 git clone https://github.com/answer826/openclaw-novel-writer.git
 cp -r openclaw-novel-writer/skills/* ~/.agents/skills/

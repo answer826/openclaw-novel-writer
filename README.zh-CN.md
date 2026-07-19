@@ -52,14 +52,6 @@ skills/openclaw-novel-writer/
 
 ## 安装
 
-### 通过 ClawHub（推荐）
-
-```bash
-clawhub install answer826/openclaw-novel-writer
-```
-
-### 手动安装
-
 ```bash
 git clone https://github.com/answer826/openclaw-novel-writer.git
 cp -r openclaw-novel-writer/skills/* ~/.agents/skills/
